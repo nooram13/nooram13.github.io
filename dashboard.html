@@ -1,526 +1,277 @@
 <!doctype html>
 <html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard - My ICT Portfolio</title>
+    <meta
+      name="description"
+      content="My first-year ICT study progress, courses, assessments and credits at HZ University of Applied Sciences."
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
 
-<head>
-  <meta charset="UTF-8">
+  <body>
+    <header>
+      <h1>My ICT Portfolio</h1>
+      <p class="header-text">HZ University of Applied Sciences</p>
 
-  <meta
-    name="viewport"
-    content="width=device-width, initial-scale=1.0"
-  >
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="why-it.html">Why IT</a>
+        <a href="dashboard.html" class="active" aria-current="page"
+          >Dashboard</a
+        >
+        <a href="blog.html">Blog</a>
+        <a href="goals.html">Goals</a>
+        <a href="direction.html">Direction</a>
+        <a href="ict-field.html">ICT Field</a>
+      </nav>
+    </header>
 
-  <title>Dashboard - My ICT Portfolio</title>
-
-  <meta
-    name="description"
-    content="My first-year ICT study progress, courses, assessments and credits at HZ University of Applied Sciences."
-  >
-
-  <link rel="stylesheet" href="css/style.css">
-</head>
-
-<body>
-
-  <header>
-
-    <h1>My ICT Portfolio</h1>
-
-    <p class="header-text">
-      HZ University of Applied Sciences
-    </p>
-
-    <nav>
-
-      <a href="index.html">
-        Home
-      </a>
-
-      <a href="about.html">
-        About
-      </a>
-
-      <a href="why-it.html">
-        Why IT
-      </a>
-
-      <a
-        href="dashboard.html"
-        class="active"
-        aria-current="page"
-      >
-        Dashboard
-      </a>
-
-      <a href="blog.html">
-        Blog
-      </a>
-
-      <a href="goals.html">
-        Goals
-      </a>
-
-      <a href="direction.html">
-        Direction
-      </a>
-
-    </nav>
-
-  </header>
-
-
-  <main>
-
-    <section class="dashboard-intro">
-
-      <p class="dashboard-small">
-        MY FIRST YEAR ♡
-      </p>
-
-      <h2>
-        Study Dashboard
-      </h2>
-
-      <p>
-        This dashboard gives an overview of my first year in the ICT
-        programme at HZ University of Applied Sciences.
-      </p>
-
-      <p>
-        It shows my courses, assessments, study credits and current
-        study progress. I can update the grades and status during the
-        year when I receive my results.
-      </p>
-
-    </section>
-
-
-    <section class="study-progress">
-
-      <div class="progress-title">
-
-        <h2>
-          My Study Progress
-        </h2>
+    <main>
+      <section class="dashboard-intro">
+        <p class="dashboard-small">MY FIRST YEAR ♡</p>
+        <h2>Study Dashboard</h2>
 
         <p>
-          0 of 60 EC completed
+          This dashboard gives an overview of my first year in the ICT programme
+          at HZ University of Applied Sciences.
         </p>
 
-      </div>
-
-
-      <div class="progress-bar">
-
-        <div class="progress-fill"></div>
-
-        <div class="boundary-line"></div>
-
-      </div>
-
-
-      <div class="progress-info">
-
-        <span>
-          0 EC
-        </span>
-
-        <span class="boundary-text">
-          45 EC Study Advice boundary
-        </span>
-
-        <span>
-          60 EC
-        </span>
-
-      </div>
-
-    </section>
-
-
-    <section class="dashboard-status">
-
-      <h2>
-        Assessment Status
-      </h2>
-
-      <p>
-        The colours below show the current status of each assessment.
-      </p>
-
-      <div class="status-list">
-
-        <span class="status-item status-not-completed">
-          Not completed
-        </span>
-
-        <span class="status-item status-passed">
-          Passed
-        </span>
-
-        <span class="status-item status-failed">
-          Insufficient
-        </span>
-
-      </div>
-
-    </section>
-
-
-    <section class="dashboard-table">
-
-      <h2>
-        Courses & Assessments
-      </h2>
-
-      <table>
-
-        <thead>
-
-          <tr>
-            <th>Quartile / Block</th>
-            <th>Course</th>
-            <th>Assessment</th>
-            <th>EC</th>
-            <th>Grade</th>
-            <th>Status</th>
-          </tr>
-
-        </thead>
-
-
-        <tbody>
-
-          <tr class="quarter-row">
-            <td colspan="6">
-              Quartile 1 / Block 1 -
-              Introduction to computer science
-            </td>
-          </tr>
-
-
-          <tr class="not-completed">
-
-            <td>1</td>
-
-            <td>
-              Programme- & Career Orientation
-              <span class="course-code">
-                CU75101V1
-              </span>
-            </td>
-
-            <td>Assignment</td>
-
-            <td>5</td>
-
-            <td>-</td>
-
-            <td>Not completed</td>
-
-          </tr>
-
-
-          <tr class="not-completed">
-
-            <td>1</td>
-
-            <td>
-              Programming Basics
-              <span class="course-code">
-                CU75102V1
-              </span>
-            </td>
-
-            <td>Assignment</td>
-
-            <td>5</td>
-
-            <td>-</td>
-
-            <td>Not completed</td>
-
-          </tr>
-
-
-          <tr class="not-completed">
-
-            <td>1</td>
-
-            <td>
-              Computer Science Basics
-              <span class="course-code">
-                CU75103V1
-              </span>
-            </td>
-
-            <td>Written Knowledge Test</td>
-
-            <td>5</td>
-
-            <td>-</td>
-
-            <td>Not completed</td>
-
-          </tr>
-
-
-          <tr class="quarter-row">
-            <td colspan="6">
-              Quartile 2 / Block 2 -
-              Game development
-            </td>
-          </tr>
-
-
-          <tr class="not-completed">
-
-            <td>2</td>
-
-            <td>
-              Object Oriented Programming
-              <span class="course-code">
-                CU75104V1
-              </span>
-            </td>
-
-            <td>Assignment</td>
-
-            <td>5</td>
-
-            <td>-</td>
-
-            <td>Not completed</td>
-
-          </tr>
-
-
-          <tr class="not-completed">
-
-            <td>2</td>
-
-            <td>
-              Agile and Team Management
-              <span class="course-code">
-                CU75105V1
-              </span>
-            </td>
-
-            <td>Assignment</td>
-
-            <td>5</td>
-
-            <td>-</td>
-
-            <td>Not completed</td>
-
-          </tr>
-
-
-          <tr class="not-completed">
-
-            <td>2</td>
-
-            <td>
-              Project: Foundations
-              <span class="course-code">
-                CU75106V1
-              </span>
-            </td>
-
-            <td>Portfolio</td>
-
-            <td>5</td>
-
-            <td>-</td>
-
-            <td>Not completed</td>
-
-          </tr>
-
-
-          <tr class="quarter-row">
-            <td colspan="6">
-              Quartile 3 / Block 3 -
-              Modern software development 1
-            </td>
-          </tr>
-
-
-          <tr class="not-completed">
-
-            <td>3</td>
-
-            <td>
-              Software Engineering Basics
-              <span class="course-code">
-                CU75107V1
-              </span>
-            </td>
-
-            <td>Assignment</td>
-
-            <td>5</td>
-
-            <td>-</td>
-
-            <td>Not completed</td>
-
-          </tr>
-
-
-          <tr class="not-completed">
-
-            <td>3</td>
-
-            <td>
-              Foundations of Data
-              <span class="course-code">
-                CU75108V1
-              </span>
-            </td>
-
-            <td>Assignment</td>
-
-            <td>5</td>
-
-            <td>-</td>
-
-            <td>Not completed</td>
-
-          </tr>
-
-
-          <tr class="not-completed">
-
-            <td>3</td>
-
-            <td>
-              Requirements Modelling
-              <span class="course-code">
-                CU75109V1
-              </span>
-            </td>
-
-            <td>Assignment</td>
-
-            <td>5</td>
-
-            <td>-</td>
-
-            <td>Not completed</td>
-
-          </tr>
-
-
-          <tr class="quarter-row">
-            <td colspan="6">
-              Quartile 4 / Block 4 -
-              Modern software development 2
-            </td>
-          </tr>
-
-
-          <tr class="not-completed">
-
-            <td>4</td>
-
-            <td>
-              Web Application Development
-              <span class="course-code">
-                CU75110V1
-              </span>
-            </td>
-
-            <td>Assignment</td>
-
-            <td>5</td>
-
-            <td>-</td>
-
-            <td>Not completed</td>
-
-          </tr>
-
-
-          <tr class="not-completed">
-
-            <td>4</td>
-
-            <td>
-              Data Science Basics
-              <span class="course-code">
-                CU75111V1
-              </span>
-            </td>
-
-            <td>Assignment</td>
-
-            <td>5</td>
-
-            <td>-</td>
-
-            <td>Not completed</td>
-
-          </tr>
-
-
-          <tr class="not-completed">
-
-            <td>4</td>
-
-            <td>
-              Project: Applied Client Solutions
-              <span class="course-code">
-                CU75112V1
-              </span>
-            </td>
-
-            <td>Portfolio</td>
-
-            <td>5</td>
-
-            <td>-</td>
-
-            <td>Not completed</td>
-
-          </tr>
-
-        </tbody>
-
-
-        <tfoot>
-
-          <tr class="total-row">
-
-            <td colspan="3">
-              Total First-Year Credits
-            </td>
-
-            <td>
-              60 EC
-            </td>
-
-            <td colspan="2">
-              0 EC completed
-            </td>
-
-          </tr>
-
-        </tfoot>
-
-      </table>
-
-    </section>
-
-  </main>
-
-
-  <footer>
-    <p>
-      My ICT Portfolio - HZ University of Applied Sciences
-    </p>
-  </footer>
-
-</body>
-
+        <p>
+          It shows my courses, assessments, study credits and current study
+          progress. I can update the grades and status during the year when I
+          receive my results.
+        </p>
+      </section>
+
+      <section class="study-progress">
+        <div class="progress-title">
+          <h2>My Study Progress</h2>
+          <p>0 of 60 EC completed</p>
+        </div>
+
+        <div class="progress-bar">
+          <div class="progress-fill"></div>
+          <div class="boundary-line"></div>
+        </div>
+
+        <div class="progress-info">
+          <span>0 EC</span>
+          <span class="boundary-text">45 EC Study Advice boundary</span>
+          <span>60 EC</span>
+        </div>
+      </section>
+
+      <section class="dashboard-status">
+        <h2>Assessment Status</h2>
+        <p>The colours below show the current status of each assessment.</p>
+
+        <div class="status-list">
+          <span class="status-item status-not-completed">Not completed</span>
+          <span class="status-item status-passed">Passed</span>
+          <span class="status-item status-failed">Insufficient</span>
+        </div>
+      </section>
+
+      <section class="dashboard-table">
+        <h2>Courses &amp; Assessments</h2>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Quartile / Block</th>
+              <th>Course</th>
+              <th>Assessment</th>
+              <th>EC</th>
+              <th>Grade</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr class="quarter-row">
+              <td colspan="6">
+                Quartile 1 / Block 1 - Introduction to computer science
+              </td>
+            </tr>
+
+            <tr class="not-completed">
+              <td>1</td>
+              <td>
+                Programme- &amp; Career Orientation
+                <span class="course-code">CU75101V1</span>
+              </td>
+              <td>Assignment</td>
+              <td>5</td>
+              <td>-</td>
+              <td>Not completed</td>
+            </tr>
+
+            <tr class="not-completed">
+              <td>1</td>
+              <td>
+                Programming Basics
+                <span class="course-code">CU75102V1</span>
+              </td>
+              <td>Assignment</td>
+              <td>5</td>
+              <td>-</td>
+              <td>Not completed</td>
+            </tr>
+
+            <tr class="not-completed">
+              <td>1</td>
+              <td>
+                Computer Science Basics
+                <span class="course-code">CU75103V1</span>
+              </td>
+              <td>Written Knowledge Test</td>
+              <td>5</td>
+              <td>-</td>
+              <td>Not completed</td>
+            </tr>
+
+            <tr class="quarter-row">
+              <td colspan="6">Quartile 2 / Block 2 - Game development</td>
+            </tr>
+
+            <tr class="not-completed">
+              <td>2</td>
+              <td>
+                Object Oriented Programming
+                <span class="course-code">CU75104V1</span>
+              </td>
+              <td>Assignment</td>
+              <td>5</td>
+              <td>-</td>
+              <td>Not completed</td>
+            </tr>
+
+            <tr class="not-completed">
+              <td>2</td>
+              <td>
+                Agile and Team Management
+                <span class="course-code">CU75105V1</span>
+              </td>
+              <td>Assignment</td>
+              <td>5</td>
+              <td>-</td>
+              <td>Not completed</td>
+            </tr>
+
+            <tr class="not-completed">
+              <td>2</td>
+              <td>
+                Project: Foundations
+                <span class="course-code">CU75106V1</span>
+              </td>
+              <td>Portfolio</td>
+              <td>5</td>
+              <td>-</td>
+              <td>Not completed</td>
+            </tr>
+
+            <tr class="quarter-row">
+              <td colspan="6">
+                Quartile 3 / Block 3 - Modern software development 1
+              </td>
+            </tr>
+
+            <tr class="not-completed">
+              <td>3</td>
+              <td>
+                Software Engineering Basics
+                <span class="course-code">CU75107V1</span>
+              </td>
+              <td>Assignment</td>
+              <td>5</td>
+              <td>-</td>
+              <td>Not completed</td>
+            </tr>
+
+            <tr class="not-completed">
+              <td>3</td>
+              <td>
+                Foundations of Data
+                <span class="course-code">CU75108V1</span>
+              </td>
+              <td>Assignment</td>
+              <td>5</td>
+              <td>-</td>
+              <td>Not completed</td>
+            </tr>
+
+            <tr class="not-completed">
+              <td>3</td>
+              <td>
+                Requirements Modelling
+                <span class="course-code">CU75109V1</span>
+              </td>
+              <td>Assignment</td>
+              <td>5</td>
+              <td>-</td>
+              <td>Not completed</td>
+            </tr>
+
+            <tr class="quarter-row">
+              <td colspan="6">
+                Quartile 4 / Block 4 - Modern software development 2
+              </td>
+            </tr>
+
+            <tr class="not-completed">
+              <td>4</td>
+              <td>
+                Web Application Development
+                <span class="course-code">CU75110V1</span>
+              </td>
+              <td>Assignment</td>
+              <td>5</td>
+              <td>-</td>
+              <td>Not completed</td>
+            </tr>
+
+            <tr class="not-completed">
+              <td>4</td>
+              <td>
+                Data Science Basics
+                <span class="course-code">CU75111V1</span>
+              </td>
+              <td>Assignment</td>
+              <td>5</td>
+              <td>-</td>
+              <td>Not completed</td>
+            </tr>
+
+            <tr class="not-completed">
+              <td>4</td>
+              <td>
+                Project: Applied Client Solutions
+                <span class="course-code">CU75112V1</span>
+              </td>
+              <td>Portfolio</td>
+              <td>5</td>
+              <td>-</td>
+              <td>Not completed</td>
+            </tr>
+          </tbody>
+
+          <tfoot>
+            <tr class="total-row">
+              <td colspan="3">Total First-Year Credits</td>
+              <td>60 EC</td>
+              <td colspan="2">0 EC completed</td>
+            </tr>
+          </tfoot>
+        </table>
+      </section>
+    </main>
+
+    <footer>
+      <p>My ICT Portfolio - HZ University of Applied Sciences</p>
+    </footer>
+  </body>
 </html>
